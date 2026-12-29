@@ -81,5 +81,5 @@ app.use((_err: unknown, _req: express.Request, res: express.Response, _next: exp
 });
 
 app.listen(config.port, () => {
-  console.log(`[Three Star Corner] Secure server running on http://localhost:${config.port}`);
+  console.log(`[Klicko] Secure server running on http://localhost:${config.port}`);
 });

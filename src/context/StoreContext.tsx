@@ -34,9 +34,9 @@ interface StoreContextValue {
 }
 
 const DEFAULT_SETTINGS: StoreSettings = {
-  storeName: 'Three Star Corner',
+  storeName: 'Klicko',
   tagline: 'Curated Everyday Excellence',
-  supportEmail: 'concierge@threestarcorner.com',
+  supportEmail: 'concierge@klicko.com',
   supportPhone: '+1 (555) 234-8910',
   currencySymbol: '$',
   freeShippingThreshold: '120',

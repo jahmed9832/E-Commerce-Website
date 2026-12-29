@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="15" fill="#111110" />
+  <rect x="1" y="1" width="62" height="62" rx="14" stroke="#2C2A27" stroke-width="1.5" />
+  <!-- Vertical stem of K -->
+  <path d="M19 16.5C19 15.6716 19.6716 15 20.5 15H25.5C26.3284 15 27 15.6716 27 16.5V47.5C27 48.3284 26.3284 49 25.5 49H20.5C19.6716 49 19 48.3284 19 47.5V16.5Z" fill="#FAF8F5" />
+  <!-- Upper precision facet -->
+  <path d="M29.5 31.2L42.8 15.6C43.35 14.95 44.32 14.88 44.96 15.44L47.3 17.5C47.92 18.04 47.98 18.98 47.44 19.6L35.2 33.8L29.5 31.2Z" fill="#FAF8F5" />
+  <!-- Lower kinetic amber facet -->
+  <path d="M29.5 32.8L35.2 30.2L47.6 44.4C48.14 45.02 48.08 45.96 47.46 46.5L45.1 48.56C44.46 49.12 43.49 49.05 42.94 48.4L29.5 32.8Z" fill="#C58B43" />
+</svg>

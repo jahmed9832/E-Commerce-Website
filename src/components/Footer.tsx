@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ShieldCheck } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { GatewayError, gatewayFetch } from '../lib/gateway';
+import { BrandLogo } from './BrandLogo';
 
 export function Footer() {
   const { settings, categories, notify } = useStore();
@@ -31,9 +32,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10">
           <div className="md:col-span-4 space-y-4">
-            <h3 className="font-display text-3xl font-semibold text-white">
-              {settings.storeName}
-            </h3>
+            <BrandLogo size="lg" tone="light" name={settings.storeName} />
             <p className="text-sm text-white/65 leading-relaxed max-w-sm">
               {settings.tagline}. Thoughtfully sourced hardware, home objects, and everyday carry
               backed by verified authenticity and dedicated concierge support.

@@ -280,7 +280,7 @@ export function ProductDetailPage() {
         <div className="lg:col-span-5 space-y-4">
           <h2 className="font-display text-3xl font-semibold text-ink">Customer Reviews</h2>
           <p className="text-sm text-ink-muted">
-            Verified impressions from Three Star Corner owners.
+            Verified impressions from Klicko owners.
           </p>
 
           {user ? (

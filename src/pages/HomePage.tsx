@@ -223,7 +223,7 @@ export function HomePage() {
               <div className="rounded-3xl overflow-hidden border border-line aspect-[4/4.5] bg-canvas-warm">
                 <img
                   src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80"
-                  alt="Three Star Corner studio"
+                  alt="Klicko curated studio"
                   className="w-full h-full object-cover"
                 />
               </div>

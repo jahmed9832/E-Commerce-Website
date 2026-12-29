@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { Lock, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { GatewayError, gatewayFetch } from '../lib/gateway';
+import { BrandLogo } from './BrandLogo';
 import type { User } from '../types';
 
 export function AuthModal() {
@@ -26,7 +27,7 @@ export function AuthModal() {
           method: 'POST',
           body: JSON.stringify({ email, password }),
         });
-        notify('Welcome back to Three Star Corner', 'success');
+        notify('Welcome back to Klicko', 'success');
       } else {
         await gatewayFetch<{ user: User }>('/session/register', {
           method: 'POST',
@@ -52,10 +53,10 @@ export function AuthModal() {
       />
       <div className="relative z-10 w-full max-w-md bg-white rounded-2xl border border-line shadow-2xl overflow-hidden">
         <div className="px-6 py-5 border-b border-line flex items-center justify-between bg-canvas">
-          <div className="flex items-center gap-2">
-            <Lock className="w-4 h-4 text-brand" />
+          <div className="flex items-center gap-2.5">
+            <BrandLogo size="sm" tone="dark" showWordmark={false} />
             <h3 className="font-display text-2xl font-semibold text-ink">
-              {mode === 'login' ? 'Sign In' : 'Create Account'}
+              {mode === 'login' ? 'Sign In to Klicko' : 'Create Account'}
             </h3>
           </div>
           <button
@@ -149,7 +150,7 @@ export function AuthModal() {
           <p className="text-center text-xs text-ink-muted pt-1">
             {mode === 'login' ? (
               <>
-                New to Three Star Corner?{' '}
+                New to Klicko?{' '}
                 <button
                   type="button"
                   onClick={() => {

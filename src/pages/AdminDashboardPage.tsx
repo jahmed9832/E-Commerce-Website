@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { GatewayError, gatewayFetch } from '../lib/gateway';
+import { BrandLogo } from '../components/BrandLogo';
 import type { Category, Order, Product, StoreSettings } from '../types';
 
 type AdminTab = 'overview' | 'products' | 'categories' | 'orders' | 'customers' | 'messages' | 'settings';
@@ -375,7 +376,10 @@ export function AdminDashboardPage() {
               Storefront
             </Link>
             <span className="text-white/20">|</span>
-            <h1 className="font-display text-2xl font-semibold">Merchant Console</h1>
+            <BrandLogo size="sm" tone="light" name={settings.storeName || 'Klicko'} />
+            <span className="text-xs text-white/50 uppercase tracking-widest hidden sm:inline">
+              Console
+            </span>
           </div>
           <span className="text-xs text-white/60">Signed in as {user.email}</span>
         </div>

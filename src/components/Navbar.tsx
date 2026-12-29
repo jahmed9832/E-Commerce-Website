@@ -11,6 +11,7 @@ import {
   Package,
 } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
+import { BrandLogo } from './BrandLogo';
 
 export function Navbar() {
   const { user, settings, cartCount, setCartOpen, setAuthModalOpen, logout } = useStore();
@@ -57,11 +58,8 @@ export function Navbar() {
           </button>
 
           {/* Brand Wordmark */}
-          <Link to="/" className="flex items-baseline gap-2 group">
-            <span className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink">
-              {settings.storeName}
-            </span>
-            <span className="hidden sm:inline-block w-1.5 h-1.5 rounded-full bg-brand mb-0.5" />
+          <Link to="/" className="flex items-center group">
+            <BrandLogo size="md" tone="dark" name={settings.storeName} />
           </Link>
 
           {/* Desktop Navigation */}

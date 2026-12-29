@@ -18,9 +18,9 @@ export const config = {
   jwtSecret: jwtSecret || 'dev_only_fallback_secret_change_me_immediately_64chars_min',
   gatewayPrefix: process.env.GATEWAY_PREFIX || '/_gateway',
   adminSeed: {
-    email: process.env.ADMIN_EMAIL || 'admin@threestarcorner.com',
-    password: process.env.ADMIN_PASSWORD || 'ThreeStar#Admin2026!',
-    name: process.env.ADMIN_NAME || 'Three Star Admin',
+    email: process.env.ADMIN_EMAIL || 'admin@klicko.com',
+    password: process.env.ADMIN_PASSWORD || 'Klicko#Admin2026!',
+    name: process.env.ADMIN_NAME || 'Klicko Admin',
   },
   dbPath: path.resolve(process.cwd(), 'server', 'data', 'store.db'),
 };

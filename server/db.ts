@@ -186,9 +186,9 @@ export function seedDatabase(): void {
 
   if (settingsCount === 0) {
     const defaultSettings: Record<string, string> = {
-      storeName: 'Three Star Corner',
+      storeName: 'Klicko',
       tagline: 'Curated Everyday Excellence',
-      supportEmail: 'concierge@threestarcorner.com',
+      supportEmail: 'concierge@klicko.com',
       supportPhone: '+1 (555) 234-8910',
       currencySymbol: '$',
       freeShippingThreshold: '120',
